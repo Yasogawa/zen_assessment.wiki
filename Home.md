@@ -6,3 +6,6 @@
 
 [こちらのリンクから遊べます。]<br>
 (https://yasogawa.github.io/zen_assessment/assessment%202.html)
+
+## 診断結果
+[こちらから](Results)
